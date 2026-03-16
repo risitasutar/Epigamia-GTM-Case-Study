@@ -106,5 +106,16 @@ A ready-to-eat **high-protein breakfast smoothie bowl** featuring:
 
 ---
 
-## Repository Structure
 
+---
+
+## Key Takeaways
+- Data-driven analysis can identify profitable product segments
+- Machine learning insights can support strategic product decisions
+- Combining analytics with GTM planning improves business impact
+
+---
+
+## Authors
+- **Risita Sutar**
+- **Anshuman Panda**
